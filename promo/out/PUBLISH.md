@@ -52,8 +52,9 @@
 - **二次元鱼娘形象借用声明**：借用自社区共创角色「大肥鱼 / 鲸鱼娘」，不是本项目原创，也不是 DeepSeek 官方素材。该角色概念早期源于 B 站 UP 主「上善无形」的「溟月」，DeepSeek 女仆版由 B 站 UP 主「ZipZipPipe」创作；社区资料通常标注 CC BY-NC-SA 4.0。本项目仅作非商业展示并署名致谢，角色与图像版权归原作者及权利人所有；如权利人提出异议，将替换或删除。完整来源见 [docs/CREDITS.md](../../docs/CREDITS.md)。
 - **QQ 交流群**：1134419871
 - **GitHub 主页**：<https://github.com/Starlit-Sky-code>
+- **GitHub 仓库 / Release**：<https://github.com/Starlit-Sky-code/dsh-annual-report> · <https://github.com/Starlit-Sky-code/dsh-annual-report/releases/tag/v0.1.2>
 - **其他市场索引**：<https://awesome-dsh-plugin.com/index.json> · <https://dshmarket.com/index.json> · <https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json>
-- **发布状态**：当前版本 0.1.2；公共仓库与 npm 发布完成前，安装命令与“检查更新”不可用（本地安装可用）。发布后请替换链接与检查结果。
+- **发布状态**：GitHub Release v0.1.2 已发布（含 `dsh-annual-report-0.1.2.tgz` 资产，已在临时 profile 验证可安装）；npm 发布因当前 npm 凭据失效而待完成，安装命令与“检查更新”需等 npm 发布。
 
 ## 制作 / 验收
 
