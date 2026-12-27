@@ -1,0 +1,122 @@
+[
+  {
+    "sessionId": "demo-session-0042",
+    "title": "把年度报告做成 8 幕小电影",
+    "workspace": "demo-orchard",
+    "workspaceName": "demo-orchard",
+    "createdAt": "2026-12-18T21:40:00.000Z",
+    "updatedAt": "2026-12-18T21:40:00.000Z",
+    "messageCount": 612,
+    "userMessageCount": 48,
+    "model": "deepseek-flash",
+    "tokens": {
+      "input": 320000,
+      "output": 41000
+    }
+  },
+  {
+    "sessionId": "demo-session-0038",
+    "title": "数据花园：周报生成器",
+    "workspace": "paper-lantern",
+    "workspaceName": "paper-lantern",
+    "createdAt": "2026-12-17T18:12:00.000Z",
+    "updatedAt": "2026-12-17T18:12:00.000Z",
+    "messageCount": 418,
+    "userMessageCount": 31,
+    "model": "deepseek-flash",
+    "tokens": {
+      "input": 184000,
+      "output": 24000
+    }
+  },
+  {
+    "sessionId": "demo-session-0035",
+    "title": "夜航助手：终端配色实验",
+    "workspace": "studio-north",
+    "workspaceName": "studio-north",
+    "createdAt": "2026-12-16T23:05:00.000Z",
+    "updatedAt": "2026-12-16T23:05:00.000Z",
+    "messageCount": 287,
+    "userMessageCount": 22,
+    "model": "deepseek-reasoner",
+    "tokens": {
+      "input": 111000,
+      "output": 19000
+    }
+  },
+  {
+    "sessionId": "demo-session-0031",
+    "title": "给旧档案做一次年度体检",
+    "workspace": "civic-garden",
+    "workspaceName": "civic-garden",
+    "createdAt": "2026-12-15T15:28:00.000Z",
+    "updatedAt": "2026-12-15T15:28:00.000Z",
+    "messageCount": 564,
+    "userMessageCount": 44,
+    "model": "deepseek-flash",
+    "tokens": {
+      "input": 276000,
+      "output": 38000
+    }
+  },
+  {
+    "sessionId": "demo-session-0026",
+    "title": "把 24 小时画成一张钟表",
+    "workspace": "data-observatory",
+    "workspaceName": "data-observatory",
+    "createdAt": "2026-12-14T11:10:00.000Z",
+    "updatedAt": "2026-12-14T11:10:00.000Z",
+    "messageCount": 373,
+    "userMessageCount": 29,
+    "model": "deepseek-flash",
+    "tokens": {
+      "input": 152000,
+      "output": 22000
+    }
+  },
+  {
+    "sessionId": "demo-session-0021",
+    "title": "海风市集摊位地图",
+    "workspace": "night-market",
+    "workspaceName": "night-market",
+    "createdAt": "2026-12-13T20:35:00.000Z",
+    "updatedAt": "2026-12-13T20:35:00.000Z",
+    "messageCount": 244,
+    "userMessageCount": 18,
+    "model": "deepseek-coder",
+    "tokens": {
+      "input": 88000,
+      "output": 14000
+    }
+  },
+  {
+    "sessionId": "demo-session-0018",
+    "title": "把待办清单折成纸飞机",
+    "workspace": "demo-orchard",
+    "workspaceName": "demo-orchard",
+    "createdAt": "2026-12-12T09:55:00.000Z",
+    "updatedAt": "2026-12-12T09:55:00.000Z",
+    "messageCount": 199,
+    "userMessageCount": 14,
+    "model": "deepseek-flash",
+    "tokens": {
+      "input": 64000,
+      "output": 11000
+    }
+  },
+  {
+    "sessionId": "demo-session-0014",
+    "title": "给桌面换一套毛玻璃",
+    "workspace": "paper-lantern",
+    "workspaceName": "paper-lantern",
+    "createdAt": "2026-12-11T22:46:00.000Z",
+    "updatedAt": "2026-12-11T22:46:00.000Z",
+    "messageCount": 512,
+    "userMessageCount": 39,
+    "model": "deepseek-flash",
+    "tokens": {
+      "input": 238000,
+      "output": 31000
+    }
+  }
+]

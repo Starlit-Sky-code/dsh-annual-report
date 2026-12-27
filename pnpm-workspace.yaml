@@ -1,0 +1,4 @@
+minimumReleaseAgeExclude:
+  - html-to-image
+allowBuilds:
+  esbuild: true

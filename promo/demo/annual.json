@@ -1,0 +1,803 @@
+{
+  "year": 2026,
+  "generatedAt": "2026-12-24T10:20:00.000Z",
+  "totals": {
+    "sessions": 96,
+    "messages": 21480,
+    "userMessages": 1284,
+    "activeDays": 68,
+    "toolCalls": 18760,
+    "outputChars": 742600,
+    "artifacts": 486,
+    "tasksCompleted": 212,
+    "tokens": {
+      "input": 38420000,
+      "output": 13860000,
+      "cache": 2640000000
+    },
+    "toolKinds": 34,
+    "workspaceKinds": 6,
+    "modelKinds": 3
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "activeDays": 3,
+      "messages": 650,
+      "userMessages": 38
+    },
+    {
+      "month": 2,
+      "activeDays": 5,
+      "messages": 1300,
+      "userMessages": 76
+    },
+    {
+      "month": 3,
+      "activeDays": 6,
+      "messages": 1600,
+      "userMessages": 96
+    },
+    {
+      "month": 4,
+      "activeDays": 7,
+      "messages": 2150,
+      "userMessages": 132
+    },
+    {
+      "month": 5,
+      "activeDays": 6,
+      "messages": 1780,
+      "userMessages": 108
+    },
+    {
+      "month": 6,
+      "activeDays": 7,
+      "messages": 2100,
+      "userMessages": 128
+    },
+    {
+      "month": 7,
+      "activeDays": 8,
+      "messages": 2540,
+      "userMessages": 152
+    },
+    {
+      "month": 8,
+      "activeDays": 4,
+      "messages": 1150,
+      "userMessages": 70
+    },
+    {
+      "month": 9,
+      "activeDays": 6,
+      "messages": 1700,
+      "userMessages": 104
+    },
+    {
+      "month": 10,
+      "activeDays": 5,
+      "messages": 1480,
+      "userMessages": 88
+    },
+    {
+      "month": 11,
+      "activeDays": 6,
+      "messages": 2060,
+      "userMessages": 124
+    },
+    {
+      "month": 12,
+      "activeDays": 5,
+      "messages": 2970,
+      "userMessages": 168
+    }
+  ],
+  "hourly": [
+    0,
+    0,
+    9,
+    6,
+    2,
+    2,
+    7,
+    29,
+    61,
+    86,
+    101,
+    94,
+    68,
+    58,
+    68,
+    79,
+    94,
+    104,
+    115,
+    108,
+    86,
+    61,
+    32,
+    14
+  ],
+  "messageHourly": [
+    0,
+    0,
+    173,
+    108,
+    43,
+    22,
+    130,
+    433,
+    866,
+    1213,
+    1472,
+    1386,
+    1039,
+    866,
+    1039,
+    1256,
+    1516,
+    1776,
+    1992,
+    2079,
+    1776,
+    1256,
+    693,
+    346
+  ],
+  "weekday": [
+    3007,
+    3329,
+    3544,
+    3652,
+    3329,
+    2578,
+    2041
+  ],
+  "weekdayHour": [
+    [
+      157,
+      98,
+      107,
+      90,
+      97,
+      151,
+      130,
+      171,
+      151,
+      166,
+      167,
+      159,
+      155,
+      86,
+      162,
+      135,
+      148,
+      148,
+      86,
+      170,
+      147,
+      112,
+      169,
+      124
+    ],
+    [
+      147,
+      134,
+      119,
+      154,
+      144,
+      109,
+      151,
+      132,
+      99,
+      140,
+      107,
+      140,
+      139,
+      126,
+      132,
+      122,
+      146,
+      162,
+      124,
+      172,
+      168,
+      94,
+      115,
+      138
+    ],
+    [
+      118,
+      89,
+      111,
+      100,
+      155,
+      140,
+      99,
+      172,
+      123,
+      84,
+      98,
+      96,
+      137,
+      151,
+      98,
+      168,
+      101,
+      81,
+      117,
+      81,
+      162,
+      112,
+      99,
+      131
+    ],
+    [
+      145,
+      155,
+      88,
+      99,
+      92,
+      104,
+      92,
+      171,
+      146,
+      139,
+      115,
+      127,
+      139,
+      135,
+      93,
+      96,
+      140,
+      135,
+      103,
+      88,
+      115,
+      137,
+      155,
+      167
+    ],
+    [
+      86,
+      138,
+      163,
+      163,
+      87,
+      139,
+      151,
+      94,
+      114,
+      109,
+      171,
+      150,
+      114,
+      111,
+      144,
+      170,
+      163,
+      165,
+      81,
+      89,
+      89,
+      93,
+      123,
+      93
+    ],
+    [
+      112,
+      93,
+      104,
+      92,
+      136,
+      159,
+      94,
+      160,
+      85,
+      127,
+      106,
+      83,
+      86,
+      160,
+      163,
+      132,
+      133,
+      137,
+      80,
+      156,
+      129,
+      84,
+      137,
+      165
+    ],
+    [
+      160,
+      121,
+      136,
+      85,
+      162,
+      92,
+      115,
+      166,
+      118,
+      160,
+      116,
+      169,
+      169,
+      162,
+      165,
+      146,
+      115,
+      147,
+      139,
+      164,
+      135,
+      93,
+      91,
+      142
+    ]
+  ],
+  "daily": [
+    {
+      "date": "2026-01-05",
+      "messages": 137
+    },
+    {
+      "date": "2026-01-12",
+      "messages": 195
+    },
+    {
+      "date": "2026-01-21",
+      "messages": 318
+    },
+    {
+      "date": "2026-02-03",
+      "messages": 252
+    },
+    {
+      "date": "2026-02-09",
+      "messages": 257
+    },
+    {
+      "date": "2026-02-17",
+      "messages": 139
+    },
+    {
+      "date": "2026-02-22",
+      "messages": 340
+    },
+    {
+      "date": "2026-02-27",
+      "messages": 312
+    },
+    {
+      "date": "2026-03-02",
+      "messages": 198
+    },
+    {
+      "date": "2026-03-08",
+      "messages": 307
+    },
+    {
+      "date": "2026-03-15",
+      "messages": 150
+    },
+    {
+      "date": "2026-03-21",
+      "messages": 173
+    },
+    {
+      "date": "2026-03-26",
+      "messages": 421
+    },
+    {
+      "date": "2026-03-30",
+      "messages": 351
+    },
+    {
+      "date": "2026-04-04",
+      "messages": 307
+    },
+    {
+      "date": "2026-04-09",
+      "messages": 358
+    },
+    {
+      "date": "2026-04-14",
+      "messages": 259
+    },
+    {
+      "date": "2026-04-19",
+      "messages": 374
+    },
+    {
+      "date": "2026-04-23",
+      "messages": 292
+    },
+    {
+      "date": "2026-04-27",
+      "messages": 369
+    },
+    {
+      "date": "2026-04-30",
+      "messages": 191
+    },
+    {
+      "date": "2026-05-03",
+      "messages": 224
+    },
+    {
+      "date": "2026-05-11",
+      "messages": 286
+    },
+    {
+      "date": "2026-05-18",
+      "messages": 397
+    },
+    {
+      "date": "2026-05-22",
+      "messages": 331
+    },
+    {
+      "date": "2026-05-26",
+      "messages": 351
+    },
+    {
+      "date": "2026-05-29",
+      "messages": 191
+    },
+    {
+      "date": "2026-06-08",
+      "messages": 258
+    },
+    {
+      "date": "2026-06-09",
+      "messages": 324
+    },
+    {
+      "date": "2026-06-10",
+      "messages": 462
+    },
+    {
+      "date": "2026-06-11",
+      "messages": 212
+    },
+    {
+      "date": "2026-06-12",
+      "messages": 342
+    },
+    {
+      "date": "2026-06-13",
+      "messages": 278
+    },
+    {
+      "date": "2026-06-14",
+      "messages": 224
+    },
+    {
+      "date": "2026-07-01",
+      "messages": 374
+    },
+    {
+      "date": "2026-07-02",
+      "messages": 175
+    },
+    {
+      "date": "2026-07-03",
+      "messages": 159
+    },
+    {
+      "date": "2026-07-04",
+      "messages": 379
+    },
+    {
+      "date": "2026-07-05",
+      "messages": 376
+    },
+    {
+      "date": "2026-07-06",
+      "messages": 416
+    },
+    {
+      "date": "2026-07-07",
+      "messages": 326
+    },
+    {
+      "date": "2026-07-08",
+      "messages": 335
+    },
+    {
+      "date": "2026-08-06",
+      "messages": 371
+    },
+    {
+      "date": "2026-08-13",
+      "messages": 305
+    },
+    {
+      "date": "2026-08-20",
+      "messages": 288
+    },
+    {
+      "date": "2026-08-27",
+      "messages": 186
+    },
+    {
+      "date": "2026-09-01",
+      "messages": 385
+    },
+    {
+      "date": "2026-09-07",
+      "messages": 237
+    },
+    {
+      "date": "2026-09-12",
+      "messages": 397
+    },
+    {
+      "date": "2026-09-18",
+      "messages": 234
+    },
+    {
+      "date": "2026-09-23",
+      "messages": 280
+    },
+    {
+      "date": "2026-09-28",
+      "messages": 167
+    },
+    {
+      "date": "2026-10-04",
+      "messages": 397
+    },
+    {
+      "date": "2026-10-10",
+      "messages": 298
+    },
+    {
+      "date": "2026-10-16",
+      "messages": 208
+    },
+    {
+      "date": "2026-10-22",
+      "messages": 224
+    },
+    {
+      "date": "2026-10-28",
+      "messages": 353
+    },
+    {
+      "date": "2026-11-02",
+      "messages": 347
+    },
+    {
+      "date": "2026-11-07",
+      "messages": 296
+    },
+    {
+      "date": "2026-11-12",
+      "messages": 271
+    },
+    {
+      "date": "2026-11-17",
+      "messages": 440
+    },
+    {
+      "date": "2026-11-22",
+      "messages": 477
+    },
+    {
+      "date": "2026-11-27",
+      "messages": 229
+    },
+    {
+      "date": "2026-12-04",
+      "messages": 727
+    },
+    {
+      "date": "2026-12-09",
+      "messages": 408
+    },
+    {
+      "date": "2026-12-15",
+      "messages": 617
+    },
+    {
+      "date": "2026-12-21",
+      "messages": 623
+    },
+    {
+      "date": "2026-12-26",
+      "messages": 595
+    }
+  ],
+  "artifactTypes": [
+    {
+      "ext": "ts",
+      "count": 142
+    },
+    {
+      "ext": "py",
+      "count": 86
+    },
+    {
+      "ext": "md",
+      "count": 74
+    },
+    {
+      "ext": "json",
+      "count": 58
+    },
+    {
+      "ext": "css",
+      "count": 44
+    },
+    {
+      "ext": "yml",
+      "count": 36
+    },
+    {
+      "ext": "svg",
+      "count": 22
+    },
+    {
+      "ext": "txt",
+      "count": 24
+    }
+  ],
+  "topTools": [
+    {
+      "name": "bash",
+      "count": 7420
+    },
+    {
+      "name": "read_image",
+      "count": 1960
+    },
+    {
+      "name": "run_code",
+      "count": 1340
+    },
+    {
+      "name": "write",
+      "count": 980
+    },
+    {
+      "name": "apply_patch",
+      "count": 740
+    }
+  ],
+  "topWorkspaces": [
+    {
+      "name": "demo-orchard",
+      "sessions": 28
+    },
+    {
+      "name": "paper-lantern",
+      "sessions": 22
+    },
+    {
+      "name": "studio-north",
+      "sessions": 17
+    },
+    {
+      "name": "civic-garden",
+      "sessions": 12
+    },
+    {
+      "name": "data-observatory",
+      "sessions": 10
+    },
+    {
+      "name": "night-market",
+      "sessions": 7
+    }
+  ],
+  "topModels": [
+    {
+      "name": "deepseek-flash",
+      "sessions": 74
+    },
+    {
+      "name": "deepseek-reasoner",
+      "sessions": 16
+    },
+    {
+      "name": "deepseek-coder",
+      "sessions": 6
+    }
+  ],
+  "records": {
+    "longestDay": {
+      "date": "2026-12-04",
+      "messages": 727
+    },
+    "latestNight": {
+      "date": "2026-11-07",
+      "hour": 2
+    },
+    "longestSession": {
+      "sessionId": "demo-session-0042",
+      "messages": 612,
+      "title": "把年度报告做成 8 幕小电影",
+      "durationMs": 15120000
+    },
+    "longestConversation": {
+      "sessionId": "demo-session-0042",
+      "messages": 612,
+      "title": "把年度报告做成 8 幕小电影",
+      "durationMs": 15120000
+    },
+    "longestStreak": {
+      "days": 8,
+      "from": "2026-07-01",
+      "to": "2026-07-08"
+    }
+  },
+  "missing": [],
+  "completed": {
+    "artifacts": [
+      {
+        "path": "src/orchard/season.ts",
+        "edits": 99,
+        "firstAt": 1760745600000,
+        "lastAt": 1762142400000
+      },
+      {
+        "path": "src/garden/weekly.tsx",
+        "edits": 61,
+        "firstAt": 1762128000000,
+        "lastAt": 1767076800000
+      },
+      {
+        "path": "README.md",
+        "edits": 48,
+        "firstAt": 1756699200000,
+        "lastAt": 1767259200000
+      },
+      {
+        "path": "styles/glass.css",
+        "edits": 57,
+        "firstAt": 1764374400000,
+        "lastAt": 1767924000000
+      },
+      {
+        "path": "data/notes.json",
+        "edits": 29,
+        "firstAt": 1759732800000,
+        "lastAt": 1765435200000
+      }
+    ],
+    "artifactCount": 486,
+    "sessionsWithArtifacts": 61,
+    "tasksCompleted": 212,
+    "topDay": {
+      "date": "2026-12-04",
+      "messages": 727
+    },
+    "topMonth": {
+      "month": 12,
+      "messages": 2970
+    },
+    "firstDay": {
+      "date": "2026-01-05",
+      "messages": 137
+    },
+    "lastDay": {
+      "date": "2026-12-26",
+      "messages": 595
+    }
+  },
+  "skipped": 4,
+  "source": {
+    "sessionsIndexed": 110,
+    "sessionsInYear": 96
+  },
+  "persona": {
+    "key": "runner",
+    "title": "晨光研究员",
+    "comment": "把问题拆开，把答案种下。",
+    "source": "rule"
+  }
+}

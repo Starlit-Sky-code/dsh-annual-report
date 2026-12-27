@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "projectType": "standard",
+  "revision": 1,
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 34,
+    "fps": 30
+  },
+  "audio": [
+    {
+      "src": "assets/audio/bgm-master.wav",
+      "start": 0,
+      "duration": 34,
+      "volume": -0.6,
+      "fadeIn": 0,
+      "fadeOut": 0
+    }
+  ],
+  "title": "promo",
+  "timeMarkers": {
+    "0a2c3d68-1b6c-47af-820e-38af31015e8c": {
+      "id": "0a2c3d68-1b6c-47af-820e-38af31015e8c",
+      "timeSpace": "project",
+      "start": 34,
+      "label": "AI 标记",
+      "notes": "优化",
+      "color": "#169cff",
+      "origin": "user",
+      "onResolve": "delete",
+      "anchor": {
+        "x": 462.1550610142834,
+        "y": 954.5553539019963,
+        "width": 976.1217006947559,
+        "height": 125.44464609800366
+      },
+      "screenshot": {
+        "$asset": "fd905a56d84e41c373b84925bc69526b56dd56d6c8b77f2d4b975d87ddfcc6cb",
+        "kind": "image",
+        "name": "marked-frame-34s.jpg"
+      },
+      "requestVersion": 1,
+      "number": 1
+    }
+  },
+  "markerSequence": 1,
+  "markerTypes": {
+    "#169cff": ""
+  }
+}

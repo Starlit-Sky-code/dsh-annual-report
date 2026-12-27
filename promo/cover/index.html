@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>你有一份2026年度 DSH报告待查收。</title>
+<style>
+  @font-face { font-family: 'Saira'; src: url('../assets/fonts/Saira-var.woff2') format('woff2'); font-weight: 100 900; font-display: block; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #eef6ff; }
+  body { font-family: "Noto Sans CJK SC", "Noto Sans SC", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; color: #0d2347; }
+  .stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: linear-gradient(135deg, #fbfdff 0%, #eef6ff 42%, #d7eaff 100%); }
+  .orb { position: absolute; border-radius: 50%; filter: blur(2px); pointer-events: none; }
+  .orb.one { width: 820px; height: 820px; right: -210px; top: -260px; background: radial-gradient(circle at 35% 35%, rgba(139,196,255,.72), rgba(139,196,255,.12) 62%, transparent 72%); }
+  .orb.two { width: 760px; height: 760px; left: -260px; bottom: -380px; background: radial-gradient(circle at 55% 40%, rgba(145,185,255,.55), rgba(200,225,255,.14) 60%, transparent 72%); }
+  .orb.three { width: 480px; height: 480px; left: 760px; top: 380px; background: radial-gradient(circle at 50% 45%, rgba(255,255,255,.9), rgba(255,255,255,0) 68%); }
+  .ring { position: absolute; inset: 0; pointer-events: none; }
+  .ghost { position: absolute; right: -76px; top: 196px; font-family: 'Saira', sans-serif; font-weight: 800; font-size: 780px; line-height: .74; letter-spacing: -.1em; color: rgba(47,124,255,.055); transform: rotate(-7deg); pointer-events: none; }
+  .pane { position: absolute; border: 1.5px solid rgba(255,255,255,.75); border-radius: 28px; background: rgba(255,255,255,.24); box-shadow: 0 28px 80px rgba(38,93,180,.10); backdrop-filter: blur(15px); pointer-events: none; }
+  .pane.p1 { width: 600px; height: 740px; right: 42px; top: 120px; transform: rotate(3.2deg); }
+  .pane.p2 { width: 310px; height: 290px; right: 530px; top: 606px; transform: rotate(-6deg); background: rgba(255,255,255,.18); }
+  .dot { position: absolute; border-radius: 50%; background: rgba(92,155,255,.35); box-shadow: 0 0 18px rgba(92,155,255,.25); }
+  .content { position: absolute; left: 110px; top: 72px; width: 1280px; z-index: 3; }
+  .kicker-row { display: flex; align-items: center; gap: 18px; }
+  .kicker { font-family: 'Saira', sans-serif; font-weight: 600; font-size: 27px; letter-spacing: .16em; color: #2f7cff; }
+  .demo { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid rgba(47,124,255,.22); border-radius: 999px; background: rgba(255,255,255,.66); color: #4c6c9d; font-size: 18px; letter-spacing: .02em; }
+  .demo i { width: 8px; height: 8px; border-radius: 50%; background: #62a8ff; display: block; }
+  h1 { margin: 38px 0 0; font-weight: 760; font-size: 92px; line-height: 1.13; letter-spacing: -.055em; }
+  h1 .line { display: block; white-space: nowrap; }
+  h1 .latin { font-family: 'Saira', sans-serif; font-weight: 780; letter-spacing: -.025em; background: linear-gradient(115deg, #1451c8 0%, #2f7cff 48%, #6bb6ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tagline { margin: 30px 0 0; font-family: 'Saira', "Noto Sans CJK SC", sans-serif; font-size: 46px; font-weight: 650; line-height: 1.15; letter-spacing: -.015em; color: #2f7cff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .chip { display: inline-flex; align-items: center; gap: 9px; padding: 11px 19px; border: 1px solid rgba(255,255,255,.95); border-radius: 999px; background: rgba(255,255,255,.55); box-shadow: 0 14px 34px rgba(35,86,164,.08); font-size: 21px; color: #39537f; backdrop-filter: blur(12px); }
+  .chip b { width: 8px; height: 8px; border-radius: 50%; background: #2f7cff; display: block; }
+  .stats { display: flex; gap: 16px; margin-top: 34px; }
+  .stat { width: 228px; padding: 20px 20px 18px; border: 1px solid rgba(255,255,255,.92); border-radius: 24px; background: rgba(255,255,255,.66); box-shadow: 0 18px 44px rgba(35,86,164,.10); backdrop-filter: blur(16px); }
+  .stat .num { font-family: 'Saira', sans-serif; font-weight: 760; font-size: 42px; line-height: 1; letter-spacing: -.035em; color: #0d2347; white-space: nowrap; }
+  .stat .num.duration { font-family: 'Saira', 'Noto Sans CJK SC', sans-serif; font-size: 29px; letter-spacing: -.04em; }
+  .stat .lab { margin-top: 8px; font-size: 20px; color: #62789e; }
+  .note { margin-top: 26px; font-size: 20px; color: #62789e; letter-spacing: .01em; }
+  .character-full { position: absolute; right: 88px; top: 108px; width: 342px; z-index: 4; filter: drop-shadow(0 30px 38px rgba(20,68,150,.22)); }
+  .character-chibi { position: absolute; right: 532px; top: 748px; width: 200px; z-index: 5; filter: drop-shadow(0 22px 28px rgba(20,68,150,.18)); }
+  .footer { position: absolute; left: 0; right: 0; bottom: 0; height: 112px; z-index: 7; background: linear-gradient(90deg, #05152f 0%, #092858 62%, #103a75 100%); color: #e8f2ff; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 0 110px; box-shadow: 0 -20px 42px rgba(7,27,58,.16); }
+  .footer .credits { font-size: 20px; line-height: 1.2; font-weight: 600; letter-spacing: .01em; }
+  .footer .statement { font-size: 18px; line-height: 1.25; color: rgba(221,238,255,.78); }
+  .footer .statement b { color: #9dc7ff; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="orb one"></div><div class="orb two"></div><div class="orb three"></div>
+  <svg class="ring" viewBox="0 0 1920 1080" fill="none" aria-hidden="true">
+    <ellipse cx="1540" cy="520" rx="485" ry="450" stroke="rgba(70,143,255,.16)" stroke-width="2"/>
+    <ellipse cx="1540" cy="520" rx="385" ry="350" stroke="rgba(70,143,255,.12)" stroke-width="1.5"/>
+    <ellipse cx="390" cy="470" rx="460" ry="360" stroke="rgba(120,175,255,.18)" stroke-width="1.5" transform="rotate(-24 390 470)"/>
+    <path d="M0 760 C 420 650, 850 880, 1390 690 S 1840 800, 1920 720" stroke="rgba(125,176,255,.16)" stroke-width="1.5"/>
+    <path d="M0 820 C 430 730, 860 930, 1390 750 S 1840 860, 1920 780" stroke="rgba(125,176,255,.12)" stroke-width="1.2"/>
+  </svg>
+  <div class="ghost">2026</div>
+  <div class="pane p1"></div><div class="pane p2"></div>
+  <span class="dot" style="left:620px;top:116px;width:10px;height:10px"></span>
+  <span class="dot" style="left:1270px;top:286px;width:7px;height:7px"></span>
+  <span class="dot" style="left:1210px;top:640px;width:5px;height:5px"></span>
+  <span class="dot" style="left:315px;top:874px;width:8px;height:8px"></span>
+  <span class="dot" style="left:890px;top:858px;width:6px;height:6px"></span>
+  <div class="content">
+    <div class="kicker-row"><div class="kicker">DSH ANNUAL REPORT · 2026</div><div class="demo"><i></i>示例 profile · 虚构数据</div></div>
+    <h1 aria-label="你有一份2026年度 DSH报告待查收。">
+      <span class="line">你有一份<span class="latin">2026</span>年度</span>
+      <span class="line"><span class="latin">DSH</span>报告待查收。</span>
+    </h1>
+    <div class="tagline">把这一年，翻成 8 幕。</div>
+    <div class="chips"><span class="chip"><b></b>8 幕年度故事</span><span class="chip"><b></b>6 套视觉主题</span><span class="chip"><b></b>纯沉浸报告</span><span class="chip"><b></b>本机生成，不上传</span></div>
+    <div class="stats">
+      <div class="stat"><div class="num">02:00</div><div class="lab">最晚还在工作</div></div>
+      <div class="stat"><div class="num duration">4 小时 12 分</div><div class="lab">最长连续对话</div></div>
+      <div class="stat"><div class="num">21,480</div><div class="lab">条消息</div></div>
+      <div class="stat"><div class="num">96</div><div class="lab">段对话</div></div>
+    </div>
+    <div class="note">68 个活跃日 · 486 个文件 · 本机计算 · 6 套视觉 · PNG / Markdown 可分享</div>
+  </div>
+  <img class="character-full" src="../assets/mascots/mascot-full.png" alt="">
+  <img class="character-chibi" src="../assets/mascots/mascot-chibi.png" alt="">
+  <div class="footer">
+    <div class="credits">作者：StarlitSky　·　制作：DSH × MotionHarness　·　MIT License　·　本片数据为虚构示例</div>
+    <div class="statement">二次元鱼娘形象借用自社区共创「大肥鱼 / 鲸鱼娘」（非 DeepSeek 官方），版权归原作者；<b>借用声明详见发布文案</b>。</div>
+  </div>
+</div>
+</body>
+</html>

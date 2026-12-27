@@ -1,0 +1,27 @@
+{
+  "year": 2026,
+  "currentYear": 2026,
+  "generated": true,
+  "generatedAt": "2026-12-24T10:20:00.000Z",
+  "totals": {
+    "sessions": 96,
+    "messages": 21480,
+    "userMessages": 1284,
+    "activeDays": 68,
+    "toolCalls": 18760,
+    "outputChars": 742600,
+    "artifacts": 486,
+    "tasksCompleted": 212,
+    "tokens": {
+      "input": 38420000,
+      "output": 13860000,
+      "cache": 2640000000
+    },
+    "toolKinds": 34,
+    "workspaceKinds": 6,
+    "modelKinds": 3
+  },
+  "sessionsIndexed": 110,
+  "indexUpdatedAt": "2026-12-24T10:15:00.000Z",
+  "skipped": 4
+}

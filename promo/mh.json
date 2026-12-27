@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "projectType": "standard",
+  "runtimeVersion": 1,
+  "entry": "src/scene.js",
+  "width": 1920,
+  "height": 1080,
+  "duration": 34,
+  "fps": 30,
+  "audio": [
+    {
+      "src": "assets/audio/bgm-master.wav",
+      "start": 0,
+      "duration": 34,
+      "volume": -0.6,
+      "fadeIn": 0.0,
+      "fadeOut": 0.0
+    }
+  ]
+}

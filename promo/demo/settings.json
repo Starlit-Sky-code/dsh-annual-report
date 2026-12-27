@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "lang": "zh",
+  "theme": "spatial",
+  "reducedMotion": false,
+  "aiEnabled": false,
+  "tokenBudget": 8000,
+  "retentionDays": 0,
+  "updatedAt": "2026-12-24T10:20:00.000Z"
+}
