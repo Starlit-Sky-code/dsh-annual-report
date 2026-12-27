@@ -126,7 +126,6 @@
 要求 DSH **0.3.0-rc.5** 或兼容的 0.3.x。
 
 ```bash
-# 已发布到 npm 后
 dsh plugin --profile web add dsh-annual-report
 ```
 

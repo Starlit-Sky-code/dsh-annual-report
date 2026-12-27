@@ -54,7 +54,7 @@
 - **GitHub 主页**：<https://github.com/Starlit-Sky-code>
 - **GitHub 仓库 / Release**：<https://github.com/Starlit-Sky-code/dsh-annual-report> · <https://github.com/Starlit-Sky-code/dsh-annual-report/releases/tag/v0.1.2>
 - **其他市场索引**：<https://awesome-dsh-plugin.com/index.json> · <https://dshmarket.com/index.json> · <https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json>
-- **发布状态**：GitHub Release v0.1.2 已发布（含 `dsh-annual-report-0.1.2.tgz` 资产，已在临时 profile 验证可安装）；npm 发布因当前 npm 凭据失效而待完成，安装命令与“检查更新”需等 npm 发布。
+- **发布状态**：npm `dsh-annual-report@0.1.2` 与 GitHub Release v0.1.2 均已发布；npm 安装与临时 profile 挂载已验证，GitHub Release 含 tarball 资产。
 
 ## 制作 / 验收
 
