@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>你有一份2026年度 DSH报告待查收。</title>
+<style>
+  @font-face { font-family: 'Saira'; src: url('../assets/fonts/Saira-var.woff2') format('woff2'); font-weight: 100 900; font-display: block; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1080px; height: 1440px; overflow: hidden; background: #eef6ff; }
+  body { font-family: "Noto Sans CJK SC", "Noto Sans SC", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; color: #0d2347; }
+  .stage { position: relative; width: 1080px; height: 1440px; overflow: hidden; background: linear-gradient(160deg, #fbfdff 0%, #eef6ff 38%, #d7eaff 100%); }
+  .orb { position: absolute; border-radius: 50%; filter: blur(2px); pointer-events: none; }
+  .orb.one { width: 700px; height: 700px; right: -230px; top: -300px; background: radial-gradient(circle at 40% 40%, rgba(139,196,255,.7), rgba(139,196,255,.14) 62%, transparent 73%); }
+  .orb.two { width: 700px; height: 700px; left: -330px; bottom: -340px; background: radial-gradient(circle at 55% 40%, rgba(145,185,255,.55), rgba(200,225,255,.14) 60%, transparent 72%); }
+  .orb.three { width: 420px; height: 420px; left: 470px; top: 590px; background: radial-gradient(circle at 50% 45%, rgba(255,255,255,.9), rgba(255,255,255,0) 68%); }
+  .ghost { position: absolute; right: -80px; top: 260px; font-family: 'Saira', sans-serif; font-weight: 800; font-size: 620px; line-height: .74; letter-spacing: -.1em; color: rgba(47,124,255,.05); transform: rotate(-7deg); pointer-events: none; }
+  .pane { position: absolute; border: 1.5px solid rgba(255,255,255,.75); border-radius: 26px; background: rgba(255,255,255,.25); box-shadow: 0 26px 70px rgba(38,93,180,.10); backdrop-filter: blur(15px); pointer-events: none; }
+  .pane.p1 { width: 410px; height: 690px; right: -34px; top: 390px; transform: rotate(3.2deg); }
+  .pane.p2 { width: 260px; height: 250px; right: 338px; top: 960px; transform: rotate(-6deg); background: rgba(255,255,255,.17); }
+  .ring { position: absolute; inset: 0; pointer-events: none; }
+  .dot { position: absolute; border-radius: 50%; background: rgba(92,155,255,.35); box-shadow: 0 0 18px rgba(92,155,255,.25); }
+  .content { position: absolute; left: 60px; top: 54px; width: 960px; z-index: 4; }
+  .kicker-row { display: flex; align-items: center; gap: 14px; }
+  .kicker { font-family: 'Saira', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: .15em; color: #2f7cff; }
+  .demo { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px; border: 1px solid rgba(47,124,255,.22); border-radius: 999px; background: rgba(255,255,255,.66); color: #4c6c9d; font-size: 14px; }
+  .demo i { width: 6px; height: 6px; border-radius: 50%; background: #62a8ff; display: block; }
+  h1 { margin: 36px 0 0; font-weight: 760; font-size: 80px; line-height: 1.16; letter-spacing: -.055em; }
+  h1 .line { display: block; white-space: nowrap; }
+  h1 .latin { font-family: 'Saira', sans-serif; font-weight: 780; letter-spacing: -.025em; background: linear-gradient(115deg, #1451c8 0%, #2f7cff 48%, #6bb6ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tagline { margin: 28px 0 0; font-family: 'Saira', "Noto Sans CJK SC", sans-serif; font-size: 39px; font-weight: 650; line-height: 1.15; letter-spacing: -.015em; color: #2f7cff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 26px; }
+  .chip { display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px; border: 1px solid rgba(255,255,255,.95); border-radius: 999px; background: rgba(255,255,255,.55); box-shadow: 0 12px 30px rgba(35,86,164,.08); font-size: 17px; color: #39537f; backdrop-filter: blur(12px); }
+  .chip b { width: 6px; height: 6px; border-radius: 50%; background: #2f7cff; display: block; }
+  .stats { display: grid; grid-template-columns: repeat(2, 250px); gap: 12px; margin-top: 28px; }
+  .stat { width: 250px; padding: 16px 17px 14px; border: 1px solid rgba(255,255,255,.92); border-radius: 20px; background: rgba(255,255,255,.67); box-shadow: 0 16px 38px rgba(35,86,164,.09); backdrop-filter: blur(16px); }
+  .stat .num { font-family: 'Saira', 'Noto Sans CJK SC', sans-serif; font-weight: 760; font-size: 36px; line-height: 1; letter-spacing: -.045em; color: #0d2347; white-space: nowrap; }
+  .stat .num.duration { font-size: 26px; letter-spacing: -.04em; }
+  .stat .lab { margin-top: 7px; font-size: 16px; color: #62789e; }
+  .note { margin-top: 18px; font-size: 17px; line-height: 1.4; color: #62789e; }
+  .character-full { position: absolute; right: 52px; top: 416px; width: 265px; z-index: 5; filter: drop-shadow(0 26px 34px rgba(20,68,150,.2)); }
+  .character-chibi { position: absolute; right: 160px; bottom: 150px; width: 188px; z-index: 6; filter: drop-shadow(0 20px 26px rgba(20,68,150,.17)); }
+  .footer { position: absolute; left: 0; right: 0; bottom: 0; height: 142px; z-index: 8; background: linear-gradient(90deg, #05152f 0%, #092858 62%, #103a75 100%); color: #e8f2ff; display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 0 54px; box-shadow: 0 -18px 38px rgba(7,27,58,.15); }
+  .footer .credits { font-size: 17px; line-height: 1.2; font-weight: 600; letter-spacing: .01em; }
+  .footer .statement { font-size: 14px; line-height: 1.28; color: rgba(221,238,255,.78); }
+  .footer .statement b { color: #9dc7ff; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="orb one"></div><div class="orb two"></div><div class="orb three"></div>
+  <svg class="ring" viewBox="0 0 1080 1440" fill="none" aria-hidden="true">
+    <ellipse cx="850" cy="760" rx="400" ry="390" stroke="rgba(70,143,255,.16)" stroke-width="2"/>
+    <ellipse cx="850" cy="760" rx="315" ry="300" stroke="rgba(70,143,255,.12)" stroke-width="1.5"/>
+    <ellipse cx="210" cy="700" rx="380" ry="330" stroke="rgba(120,175,255,.18)" stroke-width="1.5" transform="rotate(-24 210 700)"/>
+    <path d="M0 1040 C 250 950, 500 1100, 760 980 S 1020 1100, 1080 1030" stroke="rgba(125,176,255,.16)" stroke-width="1.5"/>
+  </svg>
+  <div class="ghost">2026</div>
+  <div class="pane p1"></div><div class="pane p2"></div>
+  <span class="dot" style="left:660px;top:112px;width:9px;height:9px"></span>
+  <span class="dot" style="left:990px;top:390px;width:7px;height:7px"></span>
+  <span class="dot" style="left:300px;top:880px;width:7px;height:7px"></span>
+  <span class="dot" style="left:690px;top:1120px;width:6px;height:6px"></span>
+  <div class="content">
+    <div class="kicker-row"><div class="kicker">DSH ANNUAL REPORT · 2026</div><div class="demo"><i></i>示例 profile · 虚构数据</div></div>
+    <h1 aria-label="你有一份2026年度 DSH报告待查收。">
+      <span class="line">你有一份<span class="latin">2026</span>年度</span>
+      <span class="line"><span class="latin">DSH</span>报告待查收。</span>
+    </h1>
+    <div class="tagline">把这一年，翻成 8 幕。</div>
+    <div class="chips"><span class="chip"><b></b>8 幕年度故事</span><span class="chip"><b></b>6 套视觉主题</span><span class="chip"><b></b>本机生成，不上传</span></div>
+    <div class="stats">
+      <div class="stat"><div class="num">02:00</div><div class="lab">最晚还在工作</div></div>
+      <div class="stat"><div class="num duration">4 小时 12 分</div><div class="lab">最长连续对话</div></div>
+      <div class="stat"><div class="num">21,480</div><div class="lab">条消息</div></div>
+      <div class="stat"><div class="num">96</div><div class="lab">段对话</div></div>
+    </div>
+    <div class="note">68 个活跃日 · 486 个文件 · 本机计算 · PNG / Markdown 可分享</div>
+  </div>
+  <img class="character-full" src="../assets/mascots/mascot-full.png" alt="">
+  <img class="character-chibi" src="../assets/mascots/mascot-chibi.png" alt="">
+  <div class="footer">
+    <div class="credits">作者：StarlitSky　·　制作：DSH × MotionHarness　·　MIT License　·　本片数据为虚构示例</div>
+    <div class="statement">二次元鱼娘形象借用自社区共创「大肥鱼 / 鲸鱼娘」（非 DeepSeek 官方），版权归原作者；<b>借用声明详见发布文案</b>。</div>
+  </div>
+</div>
+</body>
+</html>

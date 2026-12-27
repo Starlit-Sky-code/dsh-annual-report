@@ -6,6 +6,7 @@
 - 封面：[out/dsh-annual-report-promo-34s-1080p-cover.png](out/dsh-annual-report-promo-34s-1080p-cover.png)
 - 发布文案：[out/PUBLISH.md](out/PUBLISH.md)
 - 宣传语料库：[out/宣传语料.md](out/宣传语料.md)
+- 其他平台上传包：[out/platforms/README.md](out/platforms/README.md)
 - npm：[dsh-annual-report@0.1.2](https://www.npmjs.com/package/dsh-annual-report/v/0.1.2) · GitHub Release：[v0.1.2](https://github.com/Starlit-Sky-code/dsh-annual-report/releases/tag/v0.1.2)（含 tarball 资产）
 - 策划与成片记录：[PLAN.md](PLAN.md)
 - 源工程：[src/](src/)；素材：[assets/](assets/)；虚构 profile：[demo/](demo/)；封面 HTML：[cover/index.html](cover/index.html)

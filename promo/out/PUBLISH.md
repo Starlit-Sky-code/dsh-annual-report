@@ -5,6 +5,7 @@
 - 成片：[dsh-annual-report-promo-34s-1080p.mp4](dsh-annual-report-promo-34s-1080p.mp4)
 - 封面：[dsh-annual-report-promo-34s-1080p-cover.png](dsh-annual-report-promo-34s-1080p-cover.png)
 - 宣传语料：[宣传语料.md](宣传语料.md)
+- 其他平台上传包：[platforms/README.md](platforms/README.md)（含逐平台文案、16:9 / 3:4 封面、清单和 ZIP）
 
 ## 规格
 
