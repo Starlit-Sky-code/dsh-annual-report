@@ -30,7 +30,7 @@
 
 **功能**：8 幕年度报告 · 年度数字 / 12 个月热力图与 7×24 消息矩阵 / 完成与年度之最 / 工具、人格与结语 · 6 套主题 · 长图 PNG / Markdown / 分享文案。
 **安装（发布后生效）**：`dsh plugin --profile web add dsh-annual-report`
-**版本**：0.1.2
+**版本**：0.1.3
 **许可**：插件代码 MIT；Saira 字体 SIL OFL 1.1（`assets/fonts/Saira-OFL.txt`）。
 
 画面数据来自虚构示例 profile：96 段对话 · 68 个活跃日 · 21,480 条消息 · 486 个文件 · 最晚 02:00 还在工作 · 最长连续对话 4 小时 12 分。
@@ -53,9 +53,9 @@
 - **二次元鱼娘形象借用声明**：借用自社区共创角色「大肥鱼 / 鲸鱼娘」，不是本项目原创，也不是 DeepSeek 官方素材。该角色概念早期源于 B 站 UP 主「上善无形」的「溟月」，DeepSeek 女仆版由 B 站 UP 主「ZipZipPipe」创作；社区资料通常标注 CC BY-NC-SA 4.0。本项目仅作非商业展示并署名致谢，角色与图像版权归原作者及权利人所有；如权利人提出异议，将替换或删除。完整来源见 [docs/CREDITS.md](../../docs/CREDITS.md)。
 - **QQ 交流群**：1134419871
 - **GitHub 主页**：<https://github.com/Starlit-Sky-code>
-- **GitHub 仓库 / Release**：<https://github.com/Starlit-Sky-code/dsh-annual-report> · <https://github.com/Starlit-Sky-code/dsh-annual-report/releases/tag/v0.1.2>
+- **GitHub 仓库 / Release**：<https://github.com/Starlit-Sky-code/dsh-annual-report> · <https://github.com/Starlit-Sky-code/dsh-annual-report/releases/tag/v0.1.3>
 - **其他市场索引**：<https://awesome-dsh-plugin.com/index.json> · <https://dshmarket.com/index.json> · <https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json>
-- **发布状态**：npm `dsh-annual-report@0.1.2` 与 GitHub Release v0.1.2 均已发布；npm 安装与临时 profile 挂载已验证，GitHub Release 含 tarball 资产。
+- **发布状态**：npm `dsh-annual-report@0.1.3` 与 GitHub Release v0.1.3 均已发布；npm 安装与临时 profile 挂载已验证，GitHub Release 含 tarball 资产。
 
 ## 制作 / 验收
 

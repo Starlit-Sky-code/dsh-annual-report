@@ -3,7 +3,7 @@
 ## 作者
 
 - **StarlitSky** — 插件作者与维护者，联系：the_starlit_sky@qq.com · [GitHub](https://github.com/Starlit-Sky-code) · [仓库](https://github.com/Starlit-Sky-code/dsh-annual-report)
-- 产品：**DSH 年度报告 / DSH Annual Report**（`dsh-annual-report`，当前显示版本 0.1.2）
+- 产品：**DSH 年度报告 / DSH Annual Report**（`dsh-annual-report`，当前显示版本 0.1.3）
 - 制作支持：DSH · MotionHarness
 
 ## 二次元鱼娘形象借用声明

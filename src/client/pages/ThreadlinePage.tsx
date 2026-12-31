@@ -544,7 +544,7 @@ export function ThreadlinePage({ ctx }: { ctx: ClientContextLike }): React.React
   const [reviewOpen, setReviewOpen] = React.useState(false)
   const [opening, setOpening] = React.useState(false)
   const [expandFrom, setExpandFrom] = React.useState<ExpandOrigin | null>(null)
-  const [version, setVersion] = React.useState('0.1.2')
+  const [version, setVersion] = React.useState('0.1.3')
   const alive = React.useRef(true)
   const cardRef = React.useRef<HTMLElement>(null)
   const t = React.useMemo(() => makeT(lang), [lang])

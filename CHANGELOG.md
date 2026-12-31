@@ -1,9 +1,19 @@
 # Changelog
 
+## 0.1.3 — 2026-12-27
+
+Compatibility update for DSH 0.4.
+
+### Changed
+
+- Raised `engines.dsh` from `^0.3.0-rc.5` to `^0.4.0-rc.2` so DSH 0.4 no longer skips the bundle
+  or disables its plugin row as incompatible. The session query, session persistence, Web route,
+  sidebar and settings APIs used by the plugin are unchanged in 0.4.0-rc.2.
+- README, English README, detail docs and the in-app version surfaces now name 0.1.3 and DSH 0.4.
+
 ## 0.1.2 — 2026-12-27
 
-First working milestone: the annual report. The version is intentionally kept at 0.1.2; later version
-changes are made only with the user's approval.
+First working milestone: the annual report.
 
 ### Added
 

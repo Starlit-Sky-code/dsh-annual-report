@@ -1,4 +1,4 @@
-# 其他平台上传包 · DSH 年度报告 0.1.2
+# 其他平台上传包 · DSH 年度报告 0.1.3
 
 已准备好除抖音外的 7 个矩媒平台内容。**尚未上传**：这些账号目前都没有登录。
 
@@ -35,4 +35,4 @@
 
 二次元鱼娘形象借用自社区共创「大肥鱼 / 鲸鱼娘」，非 DeepSeek 官方素材；角色概念源于 B 站 UP 主「上善无形」的「溟月」，DeepSeek 女仆版由 B 站 UP 主「ZipZipPipe」创作；版权归原作者，本项目仅作非商业展示并署名。详见仓库 `docs/CREDITS.md`。
 
-GitHub：<https://github.com/Starlit-Sky-code/dsh-annual-report> · npm：<https://www.npmjs.com/package/dsh-annual-report/v/0.1.2> · QQ 交流群：1134419871
+GitHub：<https://github.com/Starlit-Sky-code/dsh-annual-report> · npm：<https://www.npmjs.com/package/dsh-annual-report/v/0.1.3> · QQ 交流群：1134419871

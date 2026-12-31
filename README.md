@@ -4,7 +4,7 @@
 
 把这一年真正做完的事、走过的深夜和改过的文件，认真看一遍。本地优先的 DSH 年度报告插件。
 显示名统一为 **DSH 年度报告** / **DSH Annual Report**，npm 包名为 **`dsh-annual-report`**，
-当前版本 **0.1.2**。
+当前版本 **0.1.3**。
 
 > 当前里程碑：**年度报告**已完整可用（本地统计、8 屏、6 套主题、默认空间界面、PNG / Markdown 导出、首页年度档案台）。
 > 上下文方案、阶段复盘与对话后提炼已设计，尚未实现，见「已知限制」。
@@ -123,7 +123,7 @@
 
 ## 安装
 
-要求 DSH **0.3.0-rc.5** 或兼容的 0.3.x。
+要求 DSH **0.4.0-rc.2** 或兼容的 0.4.x。
 
 ```bash
 dsh plugin --profile web add dsh-annual-report
@@ -207,7 +207,7 @@ tests/          单元测试 + jsdom 真实 client bundle 测试 + HTTP 集成�
 docs/           spikes.md（探针结论）、DETAIL*.md、screenshots/
 ```
 
-探针结论与 DSH 0.3.0-rc.5 的 API 适配见 [docs/spikes.md](docs/spikes.md)。
+探针结论、DSH 0.3.0-rc.5 的 API 适配与 DSH 0.4.0-rc.2 的兼容核对见 [docs/spikes.md](docs/spikes.md)。
 
 ## 作者与素材声明
 

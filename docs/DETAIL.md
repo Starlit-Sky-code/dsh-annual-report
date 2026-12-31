@@ -73,6 +73,6 @@ as "No data".
 
 - This milestone covers the annual report. Context plans, stage reviews and post-chat distillation
   are designed but not implemented yet, so the AI toggle and token budget have no visible effect yet.
-- Requires DSH 0.3.0-rc.5 or a compatible 0.3.x release.
+- Requires DSH 0.4.0-rc.2 or a compatible 0.4.x release.
 - PNG export runs in the browser with html-to-image; if it fails, export Markdown instead.
 - The report covers the current calendar year; earlier years are not selectable yet.

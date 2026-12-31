@@ -4,7 +4,7 @@
 
 A local-first DSH plugin for taking a proper look at what you finished, the late nights and the files
 you rewrote this year. Display name **DSH Annual Report** / **DSH 年度报告**, npm package
-**`dsh-annual-report`**, current version **0.1.2**.
+**`dsh-annual-report`**, current version **0.1.3**.
 
 > Current milestone: the **annual report** is complete (local statistics, completed-work achievements,
 > eight scenes, six themes, Spatial UI by default, PNG and Markdown export, a dense home desk). Context plans, stage reviews
@@ -154,7 +154,7 @@ you rewrote this year. Display name **DSH Annual Report** / **DSH 年度报告**
 
 ## Install
 
-Requires DSH **0.3.0-rc.5** or a compatible 0.3.x.
+Requires DSH **0.4.0-rc.2** or a compatible 0.4.x.
 
 ```bash
 # once published
@@ -252,7 +252,7 @@ tests/          unit tests + jsdom test of the real client bundle + HTTP integra
 docs/           spikes.md (probe results), DETAIL*.md, screenshots/
 ```
 
-Probe results and the DSH 0.3.0-rc.5 adaptation: [docs/spikes.md](docs/spikes.md).
+Probe results, the DSH 0.3.0-rc.5 API adaptation and the DSH 0.4.0-rc.2 compatibility check: [docs/spikes.md](docs/spikes.md).
 
 ## Author and asset statement
 

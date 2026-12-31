@@ -982,7 +982,7 @@ export function ClosingScene({
         </button>
       ) : null}
       <p className="tl-closing-foot tl-anim" style={cssVars({ '--i': 3 })}>
-        {t('closing.privacy', { version: version || '0.1.2' })}
+        {t('closing.privacy', { version: version || '0.1.3' })}
       </p>
       <div className="tl-closing-mascot-wrap">
         <MascotSpeech className="tl-speech-closing" name={t('mascot.name')} text={mascotRoast(data, t, lang)} />

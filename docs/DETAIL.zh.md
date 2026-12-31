@@ -61,6 +61,6 @@ DSH 年度报告（包名 `dsh-annual-report`）是一个本地优先的 DSH 插
   token 预算暂时没有可见效果。
 - 终末地主题仅借鉴 `endfield-ui-skill` 的设计语言，未复制其非商业许可的代码/资产；见
   `docs/endfield-style-notes.md`。
-- 需要 DSH 0.3.0-rc.5 或兼容的 0.3.x 版本。
+- 需要 DSH 0.4.0-rc.2 或兼容的 0.4.x 版本。
 - 长图导出使用浏览器端 html-to-image；失败时可改用 Markdown。
 - 目前只统计当前自然年，不能切换往年。

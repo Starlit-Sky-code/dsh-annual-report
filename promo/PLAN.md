@@ -35,7 +35,7 @@
 
 | 事实 | 数值 / 说明 | 来源 |
 | :--- | :--- | :--- |
-| 产品 | DSH 年度报告，DSH 插件，npm 包 `dsh-annual-report`，版本 0.1.2 | `package.json`、README |
+| 产品 | DSH 年度报告，DSH 插件，npm 包 `dsh-annual-report`，版本 0.1.3 | `package.json`、README |
 | 主题 | 6 套：空间界面（默认）、胶片年鉴、终端夜航、终末地、粗野主义、零界面 | `THEMES`、`constants.ts` |
 | 场景 | 8 幕：封面 → 数字 → 十二个月 → 完成与成就 → 年度之最 → 工具与工位 → 年度人格 → 结语 | `scene-list.ts`、README |
 | 数据来源 | 本机 DSH 会话；不联网、不上传；写入 `$DSH_HOME/plugin-data/dsh-annual-report/` | README「数据与隐私」 |

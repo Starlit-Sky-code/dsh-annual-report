@@ -41,7 +41,7 @@ interface UpdateInfo {
 export function SettingsSection({ ctx }: SettingsSectionProps): React.ReactElement {
   const hostActive = useHostLocale(ctx.get('locale'))
   const [settings, setSettings] = React.useState<Settings | null>(null)
-  const [version, setVersion] = React.useState('0.1.2')
+  const [version, setVersion] = React.useState('0.1.3')
   const [dataDir, setDataDir] = React.useState('')
   const [annual, setAnnual] = React.useState<AnnualData | null>(null)
   const [saving, setSaving] = React.useState(false)

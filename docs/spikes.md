@@ -364,3 +364,10 @@ transform 从 `none` 变为 `matrix(1.012, …, -2)`；切换主题出现 `.tl-t
 - 作者/借用声明落盘到 `docs/CREDITS.md`：鱼娘是社区共创「大肥鱼 / 鲸鱼娘」，非 DeepSeek 官方素材，来源为「溟月」（上善无形）与 DeepSeek 女仆版（ZipZipPipe）；本项目仅作非商业展示并署名。公开素材/来源链接已列出。
 - 宣传物料全部改用虚构 `promo/demo/` profile：96 段对话 / 68 活跃日 / 21,480 消息 / 486 文件 / 02:00 / 4 小时 12 分；重抓首页、报告 8 屏、6 套主题、长图与设置截图，删除本机工作区名、会话标题与真实数字。Promo 封面改为「你有一份2026年度 DSH报告待查收。」并加作者 / 借用声明页脚，片尾加署名。
 - 验证：`pnpm verify` 37 个测试通过；浏览器确认设置页「年度速览」、关于项目、QQ 群与市场索引渲染，检查更新返回「已是最新版本」；报告记录卡显示 4 小时 12 分；宣传片最终帧有作者与借用声明。
+
+## 第十五轮：适配 DSH 0.4.0-rc.2（0.1.3）
+
+- 运行环境升级到 **DSH 0.4.0-rc.2**（npm 最新版）。插件的 `engines.dsh` 仍为 `^0.3.0-rc.5`，DSH 0.4 会按不兼容跳过 bundle / 禁用行；本次改为 `^0.4.0-rc.2`，并同步版本与安装要求到 0.1.3 / DSH 0.4。
+- 逐项核对 0.4.0-rc.2 的宿主声明与升级指南：`sessionQuery.listSessions()` / `readSession()`、`sessionPersistence.list()`、`webServer.register()`（`WebRoute` 仍为 `kind: 'prefix'` + `auth`）、`sidebar.panellist`、`main`、`settings.section`、`settings.section.icon` 均存在且形状不变；0.3.0-rc.4 → 0.4.0-rc.2 的升级指南不涉及这些接口。
+- 在全新临时 profile 中用 tarball 安装并挂载，检查 `--dump-config` 行、启动、`/api/annual-report/version` 与年度报告页；37 个测试与类型检查通过。
+- 发布：npm `dsh-annual-report@0.1.3`、GitHub Release `v0.1.3`。
